@@ -2,14 +2,14 @@
 
 **Name:krishna teja
 **Course:** Generative AI Module
-**Batch / Year:** 
+**Batch / Year:** 2024-2028
 
 ## About me
 Write 2 to 3 lines about yourself.
 
 ## Skills I learned
 - How to generate files in AI
-- 
+- How to create projects in AI
 
 ## My work
 | Day | Folder | What is inside |
