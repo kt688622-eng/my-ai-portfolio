@@ -1,6 +1,6 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:krishna teja
 **Course:** Generative AI Module
 **Batch / Year:** 
 
@@ -8,7 +8,7 @@
 Write 2 to 3 lines about yourself.
 
 ## Skills I learned
-- 
+- How to generate files in AI
 - 
 
 ## My work
