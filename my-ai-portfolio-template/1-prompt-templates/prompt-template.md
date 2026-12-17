@@ -23,10 +23,10 @@ AUDIENCE: Class 8 Student
 | ChatGPT | after | 5 | 4 | 5 | 5 |
 | Gemini | before | 5 | 4 | 4 | 4|
 | Gemini | after | 5 | 5 | 4 | 4 |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Claude | before | 5 | 4 | 4 | 5 |
+| Claude | after | 5 | 5 | 4 | 4 |
+| Copilot | before | 5 | 4 | 4 | 4 |
+| Copilot | after | 4 | 4 | 4 | 4 |
 
 ## Failure observed
 -The weak prompt did not provide clear instructions.
