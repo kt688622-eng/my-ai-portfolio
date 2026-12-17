@@ -4,14 +4,14 @@ Add your files here. Delete this note when you add your first file.
 
 **Name:krishna teja
 **Course:** Generative AI Module
-**Batch / Year:** 
+**Batch / Year:** cse-(2024-2028)
 
 ## About me
 Write 2 to 3 lines about yourself.
 
 ## Skills I learned
 - How to generate files in AI
-- 
+- create a project using AI
 
 ## My work
 | Day | Folder | What is inside |
